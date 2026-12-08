@@ -46,3 +46,29 @@
 
 Cette section a été créée sur ma première branche secondaire.
 
+
+
+\## Technologies que je souhaite apprendre
+
+
+
+\- HTML et CSS
+
+\- JavaScript
+
+\- Python
+
+\- Java
+
+\- Git et GitHub
+
+
+
+\## Objectifs futurs
+
+
+
+Créer mes propres logiciels, sites web,
+
+mods Minecraft et projets d'intelligence artificielle.
+
